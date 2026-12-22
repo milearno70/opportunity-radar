@@ -1,0 +1,33 @@
+{
+  "name": "opportunity-radar-azerbaijan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Student opportunity discovery platform for Azerbaijan",
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "dev": "node --watch backend/src/server.js",
+    "db:migrate": "node backend/src/db/migrate.js",
+    "db:seed": "node backend/src/db/seed.js",
+    "admin:create": "node backend/scripts/create-admin.js",
+    "check": "node --check backend/src/server.js && node --check backend/src/services/matching.js && node --check src/app.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "node-cron": "^4.6.0",
+    "nodemailer": "^11.1.0",
+    "pg": "^8.13.1",
+    "rss-parser": "^3.13.0",
+    "zod": "^4.6.7"
+  }
+}

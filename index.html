@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f8fc" />
+  <meta name="description" content="Azərbaycan tələbələri üçün təqaüd, təcrübə, mübadilə, hackathon və digər imkanlar." />
+  <title>Opportunity Radar — Azərbaycan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="Opportunity Radar ana səhifə">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.2"/><path d="M12 12 19.5 4.5M16.5 4.5h3v3"/></svg></span>
+      <span class="brand-copy"><strong>Opportunity Radar</strong><small>AZƏRBAYCAN</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Əsas menyu">
+      <a class="nav-link active" href="#/" data-route="home" data-i18n="home">Ana səhifə</a>
+      <a class="nav-link" href="#/opportunities" data-route="opportunities" data-i18n="opportunities">İmkanlar</a>
+      <a class="nav-link" href="#/matches" data-route="matches" data-i18n="matching">AI uyğunluq</a>
+      <a class="nav-link" href="#/applications" data-route="applications" data-i18n="applications">Müraciətlərim</a>
+      <a class="nav-link" href="#/saved" data-route="saved" data-i18n="saved">Saxlanılanlar</a>
+      <a class="nav-link" href="#/sources" data-route="sources" data-i18n="sources">Mənbələr</a>
+      <a class="nav-link" href="#/profile" data-route="profile" data-i18n="profile">Profilim</a>
+      <a class="nav-link" href="#/admin" data-route="admin" data-i18n="admin" hidden>Admin</a>
+    </nav>
+    <div class="top-actions">
+      <div class="language-switch" aria-label="Dil seçimi">
+        <button class="lang active" data-lang="az">AZ</button><button class="lang" data-lang="en">EN</button><button class="lang" data-lang="ru">RU</button>
+      </div>
+      <button class="icon-button" id="globalSearchBtn" aria-label="Axtarış"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg></button>
+      <button class="profile-button" id="profileBtn">Xanım <span class="avatar-mini">X</span></button>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Menyunu aç">☰</button>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <!-- ANA SƏHİFƏ -->
+    <section class="view" id="view-home">
+      <section class="hero panel">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="sparkle">✦</span> Azərbaycan tələbələri üçün imkan kataloqu</span>
+          <h1>Tələbələr üçün bütün imkanlar <span>vahid təsdiqlənmiş kataloqda</span></h1>
+          <p>Təqaüdlər, təcrübə proqramları, Erasmus+ mübadilələri və gənclik layihələri — mənbəyə bağlı və şəffaf qaydalarla uyğunlaşdırılan.</p>
+          <div class="hero-buttons"><a class="button primary" href="#/opportunities">İmkanları kəşf et <span>→</span></a><a class="button secondary" href="#/profile">Profilimi doldur</a></div>
+          <div class="hero-trust"><span><i class="dot green"></i> Yoxlanılmış mənbələr</span><span><i class="dot purple"></i> Şəffaf uyğunluq</span></div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1100&q=85" alt="Kitabxanada birlikdə işləyən tələbələr" />
+          <span class="floating-stat stat-top"><span class="pin">⌖</span><strong id="sourceCount">—</strong> Mənbə sayt</span>
+          <span class="floating-stat stat-bottom"><i class="dot green"></i><strong id="activeCount">0</strong> Aktiv imkan</span>
+          <div class="visual-caption"><span>STUDENT OPPORTUNITIES</span><strong>Find your next step.</strong></div>
+        </div>
+      </section>
+      <section class="workspace-grid">
+        <div class="main-column">
+          <div class="section-heading"><span class="section-kicker">SÜRƏTLİ KEÇİDLƏR</span></div>
+          <div class="quick-grid">
+            <a class="quick-card" href="#/opportunities"><span class="quick-icon violet">◎</span><strong>İmkanlar</strong><p>Bütün imkanlar, kateqoriya və sayt üzrə süzgəc.</p><span class="quick-link violet-text">Aç →</span></a>
+            <a class="quick-card" href="#/matches"><span class="quick-icon mint">✧</span><strong>AI uyğunluq</strong><p>Profilinizə görə bal, çatışmazlıq və hazırlıq planı.</p><span class="quick-link mint-text">Aç →</span></a>
+            <a class="quick-card" href="#/profile"><span class="quick-icon blue">☺</span><strong>Profilim</strong><p>Bacarıq, təcrübə, dil və təhsil məlumatları.</p><span class="quick-link blue-text">Aç →</span></a>
+            <a class="quick-card" href="#/applications"><span class="quick-icon amber">▣</span><strong>Müraciətlərim</strong><p>Müraciət mərhələləri və qeydləriniz.</p><span class="quick-link amber-text">Aç →</span></a>
+          </div>
+          <section class="opportunity-section panel">
+            <div class="opportunity-header"><div><h2>Seçilmiş və yeni imkanlar</h2><p>Yalnız siyahıdakı mənbə saytlardan olan elanlar.</p></div><a class="text-link" href="#/opportunities">Hamısına bax →</a></div>
+            <div class="opportunity-grid" id="homeGrid"></div>
+            <div class="empty-state" id="homeEmpty" hidden><span>⌕</span><h3>Hələ imkan yoxdur</h3><p>Mənbələr skan edildikdən sonra burada görünəcək.</p></div>
+          </section>
+        </div>
+        <aside class="side-column">
+          <section class="start-panel panel"><h3>Başlayın</h3>
+            <div class="start-card"><span class="start-icon violet">◎</span><div><strong>Tələbə</strong><p>Profil yaradın və şəxsi uyğunluq balı alın.</p></div><button class="start-button violet-bg" data-action="profile">Profilimi doldur →</button></div>
+            <div class="start-card"><span class="start-icon mint">▣</span><div><strong>Universitet / təşkilat</strong><p>İmkanlarınızı kataloqa əlavə edin.</p></div><button class="start-button mint-bg" data-action="organization">Elan əlavə et →</button></div>
+          </section>
+          <section class="match-panel"><div class="match-icon">✧</div><span class="match-label">SMART MATCHING</span><h3>İmkanlar sizə uyğun olsun.</h3><p>Profilinizi doldurun, sistem uyğunluq səbəblərini və inkişaf etdirilməli bacarıqları göstərsin.</p><button class="button white-button" data-action="matching">Uyğunluğumu hesabla →</button><div class="match-decoration">✳</div></section>
+          <section class="deadline-panel panel"><div class="mini-heading"><h3>Yaxınlaşan son tarixlər</h3><span>30 GÜN</span></div><div id="deadlineList"></div></section>
+        </aside>
+      </section>
+    </section>
+
+    <!-- İMKANLAR -->
+    <section class="view" id="view-opportunities" hidden>
+      <div class="page-head"><div><span class="section-kicker">İMKANLAR</span><h1>Bütün imkanlar</h1><p>Təqaüd, təcrübə, hakaton, mübadilə və digər imkanlar. Mənbə saytlara görə süzün.</p></div><button class="button secondary compact" data-action="organization">＋ Elan əlavə et</button></div>
+      <section class="search-panel panel">
+        <div class="category-tabs" id="categoryTabs">
+          <button class="category-tab active" data-category="all"><span>▦</span> Hamısı</button>
+          <button class="category-tab" data-category="internship"><span>♧</span> Təcrübə</button>
+          <button class="category-tab" data-category="scholarship"><span>♙</span> Təqaüd</button>
+          <button class="category-tab" data-category="exchange"><span>✈</span> Mübadilə</button>
+          <button class="category-tab" data-category="hackathon"><span>♜</span> Hakaton</button>
+          <button class="category-tab" data-category="volunteer"><span>♡</span> Könüllülük</button>
+          <button class="category-tab" data-category="training"><span>▤</span> Təlim</button>
+          <button class="category-tab" data-category="job"><span>▣</span> İş</button>
+          <button class="category-tab" data-category="grant"><span>◈</span> Qrant</button>
+        </div>
+        <div class="filters-grid">
+          <label class="field search-field"><span>AÇAR SÖZ</span><div class="input-wrap"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><input id="searchInput" type="search" placeholder="Təqaüd, təcrübə, universitet..." /></div></label>
+          <label class="field"><span>TƏŞKİLAT / MƏNBƏ</span><select id="organizationFilter"><option value="all">Bütün saytlar</option></select></label>
+          <label class="field"><span>TƏSDİQ STATUSU</span><select id="statusFilter"><option value="all">Bütün statuslar</option><option value="verified">Təsdiqlənmiş</option><option value="pending">Yoxlanılır</option></select></label>
+        </div>
+        <div class="search-bottom"><div class="popular"><span>POPULYAR AXTARIŞLAR</span><button class="tag" data-query="DOST">DOST</button><button class="tag" data-query="Erasmus+">Erasmus+</button><button class="tag" data-query="Təqaüd">Təqaüd</button><button class="tag" data-query="Təcrübə">Təcrübə</button><button class="tag" data-query="Könüllü">Könüllü</button></div><div class="search-actions"><button class="button secondary compact" id="advancedBtn">☷ Ətraflı filtrlər</button><button class="button primary compact" id="searchBtn">İmkanları tap <span>→</span></button></div></div>
+        <div class="advanced-filters" id="advancedFilters" hidden><label class="field"><span>ÖLKƏ / REGION</span><select id="countryFilter"><option value="all">Bütün ölkələr</option><option value="Azerbaijan">Azərbaycan</option><option value="Germany">Almaniya</option><option value="Europe">Avropa</option><option value="Online">Onlayn</option></select></label><label class="field"><span>SON MÜRACİƏT TARİXİ</span><select id="deadlineFilter"><option value="all">Bütün tarixlər</option><option value="soon">Yaxın 30 gün</option><option value="open">Son tarix göstərilməyib</option></select></label><label class="field"><span>İŞTİRAK FORMATI</span><select id="formatFilter"><option value="all">Hamısı</option><option value="Online">Onlayn</option><option value="On-site">Əyani</option><option value="Hybrid">Hibrid</option></select></label></div>
+      </section>
+      <section class="opportunity-section panel">
+        <div class="opportunity-header"><div><h2>Nəticələr</h2><p>Hər kart mənbəyə və uyğunluq qaydalarına bağlıdır.</p></div><div class="result-meta"><span id="resultCount">0 imkan</span></div></div>
+        <details class="site-details"><summary>Saytlarda birbaşa axtar (açar söz yazılıbsa, onunla)</summary><div class="popular" id="siteSearch" style="flex-wrap:wrap"></div></details>
+        <div class="opportunity-grid" id="opportunityGrid"></div>
+        <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>Uyğun imkan tapılmadı</h3><p>Axtarış sözünü və ya filtrləri dəyişərək yenidən yoxlayın.</p><button class="button secondary" id="resetFilters">Filtrləri sıfırla</button></div>
+        <div class="load-more"><button class="button secondary" id="loadMoreBtn" hidden>Daha çox göstər</button></div>
+      </section>
+    </section>
+
+    <!-- AI UYĞUNLUQ -->
+    <section class="view" id="view-matches" hidden>
+      <div class="page-head"><div><span class="section-kicker">AI UYĞUNLUQ</span><h1>Sizə uyğun imkanlar</h1><p>Profilinizə əsasən şəffaf qaydalarla hesablanır. Bu, generativ AI deyil və qəbul zəmanəti vermir.</p></div></div>
+      <div id="matchesContent"></div>
+    </section>
+
+    <!-- MÜRACİƏTLƏRİM -->
+    <section class="view" id="view-applications" hidden>
+      <div class="page-head"><div><span class="section-kicker">MÜRACİƏTLƏRİM</span><h1>Müraciət izləyicisi</h1><p>Müraciət mərhələlərini və qeydlərinizi bir yerdə izləyin.</p></div><a class="button primary compact" href="#/opportunities">＋ İmkan tap</a></div>
+      <div id="applicationsContent"></div>
+    </section>
+
+    <!-- SAXLANILANLAR -->
+    <section class="view" id="view-saved" hidden>
+      <div class="page-head"><div><span class="section-kicker">SAXLANILANLAR</span><h1>Yadda saxladığım imkanlar</h1><p>Sonra baxmaq üçün saxladığınız elanlar.</p></div></div>
+      <div id="savedContent"></div>
+    </section>
+
+    <!-- PROFİLİM -->
+    <section class="view" id="view-profile" hidden>
+      <div class="page-head"><div><span class="section-kicker">PROFİLİM</span><h1>Tələbə profilim</h1><p>Bu məlumatlar uyğunluq balı, çatışmazlıq analizi və hazırlıq planı üçün istifadə olunur.</p></div></div>
+      <div id="profileContent"></div>
+    </section>
+
+    <!-- MƏNBƏLƏR -->
+    <section class="view" id="view-sources" hidden>
+      <div class="page-head"><div><span class="section-kicker">MƏNBƏLƏR</span><h1>Məlumat mənbələri</h1><p>İmkanlar yalnız bu saytlardan toplanır və axtarılır.</p></div></div>
+      <div id="sourcesContent"></div>
+    </section>
+
+    <!-- ADMİN -->
+    <section class="view" id="view-admin" hidden>
+      <div class="page-head"><div><span class="section-kicker">ADMİN</span><h1>Moderasiya və idarəetmə</h1><p>Elanları yoxlayın, mənbələri və istifadəçi rollarını idarə edin.</p></div></div>
+      <div id="adminContent"></div>
+    </section>
+
+    <footer class="footer"><span>© 2026 Opportunity Radar Azerbaijan</span><span>İmkanları tap. Potensialını aç.</span><a href="#/">Ana səhifə ↑</a></footer>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Bağla">×</button><span class="modal-eyebrow">OPPORTUNITY RADAR</span><h2 id="modalTitle">Tələbə profili</h2><p id="modalDescription">Profil məlumatlarınızı əlavə edin.</p><form id="modalForm"><label class="field"><span>AD SOYAD</span><input name="name" placeholder="Adınız və soyadınız" required /></label><label class="field"><span>E-POÇT</span><input name="email" type="email" placeholder="name@example.com" required /></label><label class="field"><span>TƏHSİL SAHƏSİ</span><input name="field" placeholder="Məsələn, İnformasiya texnologiyaları" /></label><label class="field"><span>MARAQ SAHƏLƏRİ</span><select name="interest"><option>Təqaüd</option><option>Təcrübə</option><option>Mübadilə</option><option>Hakaton</option><option>Könüllülük</option></select></label><button class="button primary modal-submit" type="submit">Davam et →</button></form><p class="modal-note" id="modalNote">Bu ilkin prototipdir. Məlumatlar bu brauzerdə saxlanmır.</p></section></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="src/i18n.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
